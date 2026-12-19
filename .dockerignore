@@ -1,0 +1,7 @@
+.venv/
+.git/
+token-key.json
+*.pem
+.env
+__pycache__/
+*.*yc
